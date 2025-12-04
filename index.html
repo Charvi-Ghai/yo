@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday Didi 🎀</title>
+
+    <!-- Cute Aesthetic Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Heart & Sparkle Animation -->
+    <div class="floating-container"></div>
+
+    <div class="box bounce" id="page1">
+        <h1 class="title">Didi… I have a cute surprise for you! 🎁💖</h1>
+        <p class="subtitle">Made with love by your little sister (7th class) 💞</p>
+        <button class="btn glow" onclick="showCountdown()">Click Here</button>
+    </div>
+
+    <div class="box bounce hidden" id="countdownPage">
+        <h2 class="title">Get Ready…</h2>
+        <h1 id="timer" class="count">3</h1>
+        <p class="subtitle">Your surprise is coming 🤭✨</p>
+    </div>
+
+    <div class="box bounce hidden" id="message1">
+        <h2 class="title">My First Message 💌</h2>
+        <p class="para">
+            You are the sweetest sister ever.
+            You guide me, love me, protect me and support me always.
+            I look up to you. You inspire me every single day.
+            I am the happiest little sister because I have YOU. 💗
+        </p>
+        <button class="btn glow" onclick="nextPage('message1','message2')">Next Page ➜</button>
+    </div>
+
+    <div class="box bounce hidden" id="message2">
+        <h2 class="title">For My Super Didi ✨</h2>
+        <p class="para">
+            Even when you're tired or stressed with 12th,
+            you still take care of me and make me smile.
+            You’re beautiful, strong, ki
